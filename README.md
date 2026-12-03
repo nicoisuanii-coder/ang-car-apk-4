@@ -1,10 +1,10 @@
-# ANG Car para Android (APK #6)
+# ANG Car para Android (APK #26)
 
 Descarga directa: [ANG-Car.apk](https://github.com/nicoisuanii-coder/ang-car-apk-4/raw/main/ANG-Car.apk)
 
-Ábrelo desde el teléfono Android y permite "instalar apps desconocidas". No funciona en iPhone.
+Ábrelo desde el teléfono Android y permite "instalar apps desconocidas". Si ya tienes ANG Car instalada, se instala encima como actualización y conserva tus datos. No funciona en iPhone.
 
-SHA-256: c0cf7a177fe2c8fb14a96a9e23505cb117b8b46e79d6a67f0399ebed435a2865
+SHA-256: 59736babc86fbce08f494f44c86dba0ad344045d4c314b64c35c59a26cc924d3
 
 ## Versión de prueba para escáneres ELM327 (APK #20)
 
