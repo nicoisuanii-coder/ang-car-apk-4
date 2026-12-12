@@ -1,6 +1,6 @@
 {
-  "versionCode": 126,
-  "nombre": "APK #26",
+  "versionCode": 129,
+  "nombre": "APK #29",
   "url": "https://github.com/nicoisuanii-coder/ang-car-apk-4/raw/main/ANG-Car.apk",
-  "notas": "Rondas 8 y 9: más rápida, más segura y con la demo de la feria pulida."
+  "notas": "Carga y salud (SOC/SOH) de la batería de 12 V y de alta tensión, y escaneo automático de todos los módulos al conectar."
 }
